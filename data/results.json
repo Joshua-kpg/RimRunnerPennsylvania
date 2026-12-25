@@ -10885,6 +10885,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "57d6580e-c6c8-4b1d-ab06-b47fd75ff08d": {
+   "awayMp": "73191368-687d-49aa-8586-c13ef2235318",
+   "awayScore": 33,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "pa26-x286",
+   "gameType": "conference",
+   "homeMp": "7977de97-2e08-4c7e-836d-d276f51795c9",
+   "homeScore": 48,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "57fd3166-3f62-4797-b7f4-82ddd469ea21": {
    "awayMp": "feeb1566-a54d-4bf9-9d85-f76655ebd5bf",
    "awayScore": 54,
@@ -20567,6 +20582,19 @@
    "gameId": "pa26-0080",
    "homeMp": "f0d4593d-0f00-4761-866e-42fd475791eb",
    "homeScore": 70,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "a9dd3e1e-f62c-40a2-87ab-a16ddd9061f1": {
+   "awayMp": "3436fbb7-2fca-4dfd-9e6e-f48933d96ebe",
+   "awayScore": 60,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "pa26-2100",
+   "homeMp": "e19ffbe0-5471-4292-8562-bbafa59fb46e",
+   "homeScore": 66,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
